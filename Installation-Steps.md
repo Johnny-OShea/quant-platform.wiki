@@ -7,197 +7,132 @@ No coding experience required — just follow each step in order.
 
 ## Step 1: Install Required Software
 
-Before you can run the app, you need a few tools installed.
+### 1. Install an IDE (Code Editor)
 
-1. Install an IDE (Code Editor)
-An IDE is where you’ll view and run the project’s code.
+**Recommended options:**
 
-Recommended options:
+* [Visual Studio Code](https://visualstudio.microsoft.com/downloads/) (Free) – easiest to get started with
 
-Visual Studio Code (Free) – easiest to get started with
+<img width="720" height="480" alt="image" src="https://github.com/user-attachments/assets/6759dddc-7f51-4c5f-99f1-fa65075d5e95" />
 
-[IntelliJ IDEA](https://www.jetbrains.com/idea/) – free for students, paid otherwise
+* [IntelliJ IDEA](https://www.jetbrains.com/academy/student-pack/) – free for students, paid otherwise
 
-💡 If you’re not a student, choose VS Code.
+<img width="720" height="480" alt="image" src="https://github.com/user-attachments/assets/1dc3d9df-2a64-4513-b934-e6ae06bd305d" />
 
-2. Install Python (Backend)
-The backend (server) is written in Python.
+### 2. Install Python (Backend)
 
-Download the latest Python from:
+1. Follow the link below and download Python.
 
-Windows/macOS: https://www.python.org/downloads/
+    * Windows/macOS: https://www.python.org/downloads/
 
-During installation on Windows, check the box “Add Python to PATH”.
+<img width="720" height="480" alt="image" src="https://github.com/user-attachments/assets/8b190e40-3c6f-4a9d-9226-2abab1ce7211" />
 
-To check it worked:
+2. **During installation on Windows, check the box “Add Python to PATH”.**
 
-Open a terminal:
+3. *To check it worked:*
 
-macOS: Open Terminal app
+    * Open a terminal:
 
-Windows: Open Command Prompt
+         * on macOS: Open Terminal app
+    
+         * on Windows: Open Command Prompt
 
-Type:
+    * Type: `python --version`
 
-bash
-Copy
-Edit
-python --version
-You should see something like Python 3.x.x.
+    * You should see something like Python 3.x.x.
 
-3. Install Node.js + npm (Frontend)
-The frontend (website UI) runs on React, which needs Node.js and npm.
+<img width="720" height="240" alt="image" src="https://github.com/user-attachments/assets/1632d611-69d1-44ef-9c8e-32be40ace154" />
 
-Download from:
+### 3. Install Node.js + npm (Frontend)
 
-Windows/macOS: https://nodejs.org/en/download/
+1. Download from: https://nodejs.org/en/download/
 
-Choose LTS version (recommended for stability).
+<img width="720" height="480" alt="image" src="https://github.com/user-attachments/assets/61dc6b1f-9c08-4e83-98fc-c72ad95fa02b" />
 
-To check it worked:
+2. To check if it worked open the terminal again and type:
+ 
+   * 'node --version'
+ 
+   * 'npm --version'
 
-bash
-Copy
-Edit
-node --version
-npm --version
-4. Install Docker (Optional for now)
-We’ll use Docker later for containerized deployments.
+   * You should see something like below. Note, mine might be smaller numbers, this does not matter.
 
-https://www.docker.com/get-started/
+<img width="720" height="240" alt="image" src="https://github.com/user-attachments/assets/d7e1f428-ec81-44e3-be59-bbab9095e72b" />
 
-You can skip running Docker for now — just install it so you’re ready later.
+### 4. Install Docker **(Optional for now)**
 
-Step 2: Get the Project Code
-1. Clone the repository
-Open VS Code or IntelliJ IDEA.
+1. Download at https://www.docker.com/get-started/
 
-Find the option:
+2. You can skip running Docker for now — just install it so you’re ready later.
 
-VS Code: View → Command Palette → Git: Clone
+---
 
-IntelliJ: File → New → Project from Version Control
+## Step 2: Get the Project Code
 
-Paste the repository URL provided to you (example):
+### 1. Clone the repository
 
-bash
-Copy
-Edit
-https://github.com/YourUsername/your-project.git
-Choose a folder to save the project.
+1. Open VS Code or IntelliJ IDEA.
 
-Once cloned, your IDE will show all the project files.
+    * **VS Code**: View → Command Palette → Git: Clone
 
-Step 3: Set Up and Run the Backend (Python)
-Open the terminal inside your IDE
+    * **IntelliJ**: File → New → Project from Version Control
 
-VS Code: View → Terminal
+2. Paste the repository URL provided to you (example):
 
-IntelliJ: View → Tool Windows → Terminal
+    * 'https://github.com/YourUsername/your-project.git'
 
-Navigate to the backend folder (if your backend is in a subfolder):
+3. Choose a folder to save the project.
 
-bash
-Copy
-Edit
-cd backend
-Create a virtual environment
-This keeps dependencies separate from your computer’s system.
+4. Once cloned, your IDE will show all the project files.
 
-bash
-Copy
-Edit
-python -m venv venv
-Activate the virtual environment
+---
 
-macOS:
+## Step 3: Set Up and Run the Backend (Python)
 
-bash
-Copy
-Edit
-source venv/bin/activate
-Windows:
+1. Open the terminal inside your IDE
 
-bash
-Copy
-Edit
-venv\Scripts\activate
-Install backend dependencies:
+    * **VS Code:** View → Terminal
 
-bash
-Copy
-Edit
-pip install -r requirements.txt
-Run the backend:
+    * **IntelliJ:** View → Tool Windows → Terminal
 
-bash
-Copy
-Edit
-python app.py
-or, if your backend uses Flask:
+2. Type: 'python -m venv venv'
 
-bash
-Copy
-Edit
-flask run
-You should see something like:
+3. Then, to make sure it is running type:
 
-nginx
-Copy
-Edit
-Running on http://127.0.0.1:5000/
-Step 4: Set Up and Run the Frontend (React)
-Open a second terminal in your IDE (keep the backend running in the first one).
+    * macOS: 'source venv/bin/activate'
 
-Navigate to the frontend folder:
+    * Windows: 'venv\Scripts\activate'
 
-bash
-Copy
-Edit
-cd frontend
-Install frontend dependencies:
+4. Type: 'pip install -r requirements.txt'
 
-bash
-Copy
-Edit
-npm install
-Start the frontend:
+5. Finally, type: 'python backend/app.py'
 
-bash
-Copy
-Edit
-npm start
-After a moment, your browser should open at:
+    * You should see something like:
 
-arduino
-Copy
-Edit
-http://localhost:3000
-Step 5: View the App
-Backend (API): http://localhost:5000/
+<img width="720" height="240" alt="image" src="https://github.com/user-attachments/assets/2178e19f-c9b0-436f-8f81-7c7c0d8d0642" />
 
-Frontend (website): http://localhost:3000/
+6. To ensure it worked, go to: http://127.0.0.1:5000/api/hello
 
-Both must be running at the same time for full functionality.
+<img width="720" height="240" alt="image" src="https://github.com/user-attachments/assets/c807bcb2-8a27-4702-9284-48f051d382c6" />
 
-Troubleshooting
-If python doesn’t work on Windows, try:
+---
 
-bash
-Copy
-Edit
-py --version
-and replace python in commands with py.
+## Step 4: Set Up and Run the Frontend (React)
 
-If npm start fails, delete the node_modules folder in frontend and run:
+1. Open a second terminal in your IDE (keep the backend running in the first one).
 
-bash
-Copy
-Edit
-npm install
-If you see “permission denied” on macOS when activating the venv:
+<img width="586" height="152" alt="image" src="https://github.com/user-attachments/assets/29cb9720-c44b-4208-9e51-76966414d2a8" />
 
-bash
-Copy
-Edit
-chmod +x venv/bin/activate
+2. Type: 'cd frontend'
+
+3. Type: 'npm install'
+
+4. Type: 'npm start'
+
+    * If it ask "Something is already running, do you wanna use another port", just type 'Y'
+
+    * After a moment, your browser should open at: http://localhost:3000
+
+---
+
+**That is it, now you should be able to see the application**
